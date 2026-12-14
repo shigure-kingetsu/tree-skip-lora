@@ -1,0 +1,9 @@
+{
+  "val_path": "/root/t/clinc_rework/preds/tree5_s0-val.jsonl",
+  "l1_acc": 0.9625806451612903,
+  "l1_oos_rec": 0.73,
+  "l1_oos_prec": 0.8690476190476191,
+  "l1_oos_f1": 0.7934782608695652,
+  "l2_acc": 0.9766666666666667,
+  "passed": true
+}

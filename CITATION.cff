@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the technical report below."
+title: "Tree-Skip LoRA: training recipes, fixed subsets and per-item predictions"
+type: software
+authors:
+  - name: "Shigure Kingetsu"
+repository-code: "https://github.com/shigure-kingetsu/tree-skip-lora"
+license: MIT
+version: "v1.0.0"
+preferred-citation:
+  type: report
+  title: "Tree-to-Skip LoRA versus Equal-Budget Flat Fine-Tuning: A Controlled Evaluation on Three Public Benchmarks"
+  authors:
+    - name: "Shigure Kingetsu"
+  year: 2026
+  url: "https://github.com/shigure-kingetsu/tree-skip-lora"
+  notes: "report/main.pdf of the repository"

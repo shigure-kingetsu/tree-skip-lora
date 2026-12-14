@@ -1,0 +1,30 @@
+{
+  "val_path": "/root/t/debug_rework/preds/tree25_s0-val.jsonl",
+  "tasks": {
+    "L1_category": {
+      "correct": 492,
+      "total": 719,
+      "acc": 0.6842837273991655
+    },
+    "L2_logic_error": {
+      "correct": 40,
+      "total": 84,
+      "acc": 0.47619047619047616
+    },
+    "L2_multiple_error": {
+      "correct": 168,
+      "total": 324,
+      "acc": 0.5185185185185185
+    },
+    "L2_reference_error": {
+      "correct": 92,
+      "total": 102,
+      "acc": 0.9019607843137255
+    },
+    "L2_syntax_error": {
+      "correct": 73,
+      "total": 106,
+      "acc": 0.6886792452830188
+    }
+  }
+}

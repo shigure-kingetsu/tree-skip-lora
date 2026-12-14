@@ -1,0 +1,14 @@
+{
+  "n": 5500,
+  "all_acc": 0.8285454545454546,
+  "in_acc": 0.906,
+  "in_mac_f1": 0.9250801907639762,
+  "oos_rec": 0.48,
+  "oos_prec": 0.963855421686747,
+  "oos_f1": 0.6408544726301735,
+  "xdom_rate_all_in": 0.010888888888888889,
+  "xdom_err_cnt": 49,
+  "same_dom_err_cnt": 106,
+  "false_oos_cnt": 18,
+  "invalid_cnt": 706
+}

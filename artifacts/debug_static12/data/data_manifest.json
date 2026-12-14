@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "train": 1502,
+    "val": 311,
+    "test": 308
+  },
+  "train_cats": {
+    "syntax error": 540,
+    "clean": 476,
+    "reference error": 486
+  },
+  "files": [
+    {
+      "path": "flat-val.jsonl",
+      "rows": 311,
+      "sha256": "0e2236cc22b56840de48b763c9625441092e4d8ad5cefc2a85ffb91b9f7893d8"
+    },
+    {
+      "path": "flat-test.jsonl",
+      "rows": 308,
+      "sha256": "512b71a870d6c2a7359a7116ad251040d9066a8d4d6b7b688aaf4b19a98fed99"
+    },
+    {
+      "path": "tree-val.jsonl",
+      "rows": 519,
+      "sha256": "d040cbb72b8263312770813888d16ccd77ce2bce1cd6a58c659ec9f8ffbf4c85"
+    },
+    {
+      "path": "flat100-train.jsonl",
+      "rows": 1502,
+      "sha256": "6cce3d49da1fdd68ed6020cfee039b58710707d8605a8d90c81dc4c61be41530"
+    },
+    {
+      "path": "tree100-train.jsonl",
+      "rows": 2528,
+      "sha256": "8e7d4b0b89dd46e72c673dc645371aae0ca92bed3d35721440b5d930e2162e29"
+    }
+  ]
+}

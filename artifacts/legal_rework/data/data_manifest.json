@@ -1,0 +1,135 @@
+{
+  "files": [
+    {
+      "path": "train.jsonl",
+      "rows": 5532,
+      "sha256": "5b83925c6615abf00099d9a27e86ebd3c5878e3ee93c4c4e02ef8b8d2c6849ce"
+    },
+    {
+      "path": "validation.jsonl",
+      "rows": 2275,
+      "sha256": "86b0eda110b9ed7dc9f0719a49c819cfca3babf3bc0df4ba3a65943765c16f06"
+    },
+    {
+      "path": "test.jsonl",
+      "rows": 1607,
+      "sha256": "bf073efc4f9179125519b03277663261605286879cafea5926e200eca7265b32"
+    },
+    {
+      "path": "flat-val.jsonl",
+      "rows": 2275,
+      "sha256": "3f156ce78e3606127854eef779317713490a7dd0260fe72955eacadfee736138"
+    },
+    {
+      "path": "tree-val.jsonl",
+      "rows": 7060,
+      "sha256": "4fe3b004f4124d237c20b5e3283b125f3b0da323ca27f718960ea2717f571738"
+    },
+    {
+      "path": "flat-test.jsonl",
+      "rows": 1607,
+      "sha256": "357e19b4d6b1c1f41e598af949f2c4563617b57f757b1a70b7a2c4319d607b11"
+    },
+    {
+      "path": "tree-test.jsonl",
+      "rows": 4996,
+      "sha256": "593257f7169e99c360782648eede97a52da345c469f41930817bb1a418760a68"
+    },
+    {
+      "path": "flat100-train.jsonl",
+      "rows": 5954,
+      "sha256": "b7781be56767b5f490aa1753a694de77fe89f3ca5351964898861568b3eca27f"
+    },
+    {
+      "path": "tree100-train.jsonl",
+      "rows": 4535,
+      "sha256": "510d482f06cbe0f45eb4f3a69407fda3225970d00ecc6905e0709b97ee900e0e"
+    },
+    {
+      "path": "flat20_s0-train.jsonl",
+      "rows": 1228,
+      "sha256": "07fe311d603018ea2814ca280db5ac6fbef4a7090e52322f680afe22310e4194"
+    },
+    {
+      "path": "tree20_s0-train.jsonl",
+      "rows": 1126,
+      "sha256": "c0d61d6af7a2e87f6797c7893e1e2a91cb11aaf872639a0acd609f83afc4eaf8"
+    },
+    {
+      "path": "flat20_s1-train.jsonl",
+      "rows": 1228,
+      "sha256": "bb5ef2362324f098266bf1ccae5596bf71febe3749049873d7b83c5557dbb626"
+    },
+    {
+      "path": "tree20_s1-train.jsonl",
+      "rows": 1126,
+      "sha256": "1e22fc6c9853621d0f7e921db14d339779e5253cf0a194ccd9c2e687ca6f455b"
+    },
+    {
+      "path": "flat20_s2-train.jsonl",
+      "rows": 1228,
+      "sha256": "d67590b1ad3e194cc04bf799a9bd3dabc5b39af66b45467a148ac260d64000ca"
+    },
+    {
+      "path": "tree20_s2-train.jsonl",
+      "rows": 1126,
+      "sha256": "3deb4695889bdf2e6dd4a833c0c31d3906079239006b6a719b7d77f99e0020bf"
+    }
+  ],
+  "subsets": {
+    "s0": {
+      "index_file": "unfair_tos_20pct_s0_orig1108.json",
+      "total": 1108,
+      "fair": 980,
+      "unfair": 128,
+      "per_cls": {
+        "0": 38,
+        "1": 29,
+        "2": 28,
+        "3": 19,
+        "4": 16,
+        "5": 8,
+        "6": 8,
+        "7": 6
+      },
+      "flat_rows": 1228,
+      "tree_rows": 1126
+    },
+    "s1": {
+      "index_file": "unfair_tos_20pct_s1_seed101.json",
+      "total": 1107,
+      "fair": 980,
+      "unfair": 127,
+      "per_cls": {
+        "0": 38,
+        "1": 29,
+        "2": 27,
+        "3": 18,
+        "4": 15,
+        "5": 8,
+        "6": 8,
+        "7": 6
+      },
+      "flat_rows": 1228,
+      "tree_rows": 1126
+    },
+    "s2": {
+      "index_file": "unfair_tos_20pct_s2_seed202.json",
+      "total": 1106,
+      "fair": 980,
+      "unfair": 126,
+      "per_cls": {
+        "0": 38,
+        "1": 29,
+        "2": 29,
+        "3": 17,
+        "4": 16,
+        "5": 8,
+        "6": 9,
+        "7": 6
+      },
+      "flat_rows": 1228,
+      "tree_rows": 1126
+    }
+  }
+}

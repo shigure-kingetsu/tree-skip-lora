@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.jsonl text eol=lf
+*.tsr binary
+*.tsq binary
+*.pdf binary
+*.gz binary
+*.png binary

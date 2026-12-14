@@ -1,0 +1,24 @@
+{
+  "val_path": "/root/t/debug_static12/preds/tree12_seed43-val.jsonl",
+  "tasks": {
+    "L1_category": {
+      "correct": 281,
+      "total": 311,
+      "acc": 0.9035369774919614,
+      "passed": true
+    },
+    "L2_reference_error": {
+      "correct": 90,
+      "total": 102,
+      "acc": 0.8823529411764706,
+      "passed": true
+    },
+    "L2_syntax_error": {
+      "correct": 78,
+      "total": 106,
+      "acc": 0.7358490566037735,
+      "passed": false
+    }
+  },
+  "passed": false
+}

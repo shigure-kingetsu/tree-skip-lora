@@ -1,0 +1,348 @@
+START_STATIC12: Fri Dec 11 05:01:13 UTC 2026
+=== 0. Zero-Shot Baseline (Qwen2.5-Coder-7B-Instruct Static-12) ===
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 308 rows in 38.2s | top1=143/308 (46.43%) -> /root/t/debug_static12/preds/zeroshot-test.jsonl
+=== Zero-Shot Qwen2.5-Coder-7B Static-12 ===
+  Top1=46.43% | Cat3Acc=59.42% | MacF1(12)=27.84% | Bug11(Mic/Mac)=30.82/24.75 | MacPR-AUC=45.01% | BugRec=44.08% | ClnSpec=98.97% | XCatErr=2.84%
+=== [Flat->Flat Static-12 seed42] Stage 1 (120 steps, LR=1e-4) ===
+[train] /root/t/debug_static12/data/flat100-train.jsonl | n=1502 trunc=21 mean_len=480.0 | MAX_STEPS=120 LR=0.0001 SEED=42
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/120 | avg_loss=1.5250 | lr=1.67e-05 | 19s (eta 2251s)
+step   20/120 | avg_loss=0.7910 | lr=9.68e-05 | 385s (eta 1927s)
+step   40/120 | avg_loss=0.4622 | lr=8.07e-05 | 771s (eta 1543s)
+step   60/120 | avg_loss=0.3436 | lr=5.55e-05 | 1164s (eta 1164s)
+step   80/120 | avg_loss=0.3137 | lr=2.87e-05 | 1550s (eta 775s)
+step  100/120 | avg_loss=0.2808 | lr=8.14e-06 | 1932s (eta 386s)
+step  120/120 | avg_loss=0.2266 | lr=1.90e-08 | 2326s (eta 0s)
+Saved /root/t/debug_static12/runs/flat12_seed42_s1/final in 2326.5s
+=== [Flat->Flat Static-12 seed42] Stage 2 (120 steps, LR=5e-5) ===
+[train] /root/t/debug_static12/data/flat100-train.jsonl | n=1502 trunc=21 mean_len=480.0 | MAX_STEPS=120 LR=5e-05 SEED=1042
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+[train] Continuing from INIT: /root/t/debug_static12/runs/flat12_seed42_s1/final
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/120 | avg_loss=0.3149 | lr=8.33e-06 | 22s (eta 2651s)
+step   20/120 | avg_loss=0.2181 | lr=4.84e-05 | 390s (eta 1951s)
+step   40/120 | avg_loss=0.2494 | lr=4.04e-05 | 776s (eta 1552s)
+step   60/120 | avg_loss=0.1563 | lr=2.78e-05 | 1160s (eta 1160s)
+step   80/120 | avg_loss=0.1369 | lr=1.43e-05 | 1552s (eta 776s)
+step  100/120 | avg_loss=0.1392 | lr=4.07e-06 | 1944s (eta 389s)
+step  120/120 | avg_loss=0.1127 | lr=9.49e-09 | 2329s (eta 0s)
+Saved /root/t/debug_static12/runs/flat12_seed42_s2/final in 2329.8s
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 311 rows in 39.2s | top1=251/311 (80.71%) -> /root/t/debug_static12/preds/flat12_seed42-val.jsonl
+[eval] 308 rows in 37.2s | top1=259/308 (84.09%) -> /root/t/debug_static12/preds/flat12_seed42-test.jsonl
+=== Flat->Flat Static-12 seed42 (240 steps) ===
+  Top1=84.09% | Cat3Acc=90.26% | MacF1(12)=82.14% | Bug11(Mic/Mac)=82.74/81.70 | MacPR-AUC=88.37% | BugRec=94.31% | ClnSpec=86.60% | XCatErr=2.37%
+=== [Tree->Skip Static-12 seed42] Stage 1 Clean 3-Way Tree (120 steps, LR=1e-4) ===
+[train] /root/t/debug_static12/data/tree100-train.jsonl | n=2528 trunc=11 mean_len=322.3 | MAX_STEPS=120 LR=0.0001 SEED=42
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/120 | avg_loss=0.9834 | lr=1.67e-05 | 18s (eta 2169s)
+step   20/120 | avg_loss=0.5084 | lr=9.68e-05 | 295s (eta 1473s)
+step   40/120 | avg_loss=0.3226 | lr=8.07e-05 | 573s (eta 1146s)
+step   60/120 | avg_loss=0.2578 | lr=5.55e-05 | 848s (eta 848s)
+step   80/120 | avg_loss=0.2135 | lr=2.87e-05 | 1135s (eta 568s)
+step  100/120 | avg_loss=0.1606 | lr=8.14e-06 | 1415s (eta 283s)
+step  120/120 | avg_loss=0.1573 | lr=1.90e-08 | 1705s (eta 0s)
+Saved /root/t/debug_static12/runs/tree12_seed42_s1/final in 1705.9s
+=== [Tree->Skip Static-12 seed42] Validation-Only Stage-1 Gate Check ===
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 519 rows in 44.3s | top1=447/519 (86.13%) -> /root/t/debug_static12/preds/tree12_seed42-val.jsonl
+=== VALIDATION-ONLY STATIC-12 TREE GATE (/root/t/debug_static12/preds/tree12_seed42-val.jsonl) ===
+  [PASS] L1_category            | Acc = 89.71% (279/311)
+  [PASS] L2_reference_error     | Acc = 89.22% (91/102)
+  [FAIL] L2_syntax_error        | Acc = 72.64% (77/106)
+  --> Overall Static-12 Gate (>=85% all nodes): PARTIAL/FAILED
+=== [Tree->Skip Static-12 seed42] Stage 2 Closed-Set Skip (120 steps, LR=5e-5) ===
+[train] /root/t/debug_static12/data/flat100-train.jsonl | n=1502 trunc=21 mean_len=480.0 | MAX_STEPS=120 LR=5e-05 SEED=1042
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+[train] Continuing from INIT: /root/t/debug_static12/runs/tree12_seed42_s1/final
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/120 | avg_loss=0.5306 | lr=8.33e-06 | 22s (eta 2638s)
+step   20/120 | avg_loss=0.2991 | lr=4.84e-05 | 389s (eta 1947s)
+step   40/120 | avg_loss=0.3245 | lr=4.04e-05 | 774s (eta 1549s)
+step   60/120 | avg_loss=0.2050 | lr=2.78e-05 | 1157s (eta 1157s)
+step   80/120 | avg_loss=0.1748 | lr=1.43e-05 | 1549s (eta 774s)
+step  100/120 | avg_loss=0.1885 | lr=4.07e-06 | 1940s (eta 388s)
+step  120/120 | avg_loss=0.1413 | lr=9.49e-09 | 2325s (eta 0s)
+Saved /root/t/debug_static12/runs/skip12_seed42_s2/final in 2324.9s
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 311 rows in 39.4s | top1=256/311 (82.32%) -> /root/t/debug_static12/preds/skip12_seed42-val.jsonl
+[eval] 308 rows in 37.1s | top1=257/308 (83.44%) -> /root/t/debug_static12/preds/skip12_seed42-test.jsonl
+=== Tree->Skip Static-12 seed42 (240 steps) ===
+  Top1=83.44% | Cat3Acc=91.23% | MacF1(12)=80.49% | Bug11(Mic/Mac)=81.50/79.82 | MacPR-AUC=85.74% | BugRec=95.73% | ClnSpec=85.57% | XCatErr=1.90%
+=== [Flat->Flat Static-12 seed43] Stage 1 (120 steps, LR=1e-4) ===
+[train] /root/t/debug_static12/data/flat100-train.jsonl | n=1502 trunc=21 mean_len=480.0 | MAX_STEPS=120 LR=0.0001 SEED=43
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/120 | avg_loss=1.3867 | lr=1.67e-05 | 22s (eta 2591s)
+step   20/120 | avg_loss=0.7607 | lr=9.68e-05 | 394s (eta 1968s)
+step   40/120 | avg_loss=0.5149 | lr=8.07e-05 | 775s (eta 1550s)
+step   60/120 | avg_loss=0.4002 | lr=5.55e-05 | 1161s (eta 1161s)
+step   80/120 | avg_loss=0.2920 | lr=2.87e-05 | 1549s (eta 774s)
+step  100/120 | avg_loss=0.2368 | lr=8.14e-06 | 1934s (eta 387s)
+step  120/120 | avg_loss=0.2197 | lr=1.90e-08 | 2323s (eta 0s)
+Saved /root/t/debug_static12/runs/flat12_seed43_s1/final in 2322.9s
+=== [Flat->Flat Static-12 seed43] Stage 2 (120 steps, LR=5e-5) ===
+[train] /root/t/debug_static12/data/flat100-train.jsonl | n=1502 trunc=21 mean_len=480.0 | MAX_STEPS=120 LR=5e-05 SEED=1043
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+[train] Continuing from INIT: /root/t/debug_static12/runs/flat12_seed43_s1/final
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/120 | avg_loss=0.3221 | lr=8.33e-06 | 20s (eta 2410s)
+step   20/120 | avg_loss=0.2050 | lr=4.84e-05 | 387s (eta 1933s)
+step   40/120 | avg_loss=0.2237 | lr=4.04e-05 | 772s (eta 1544s)
+step   60/120 | avg_loss=0.2001 | lr=2.78e-05 | 1153s (eta 1153s)
+step   80/120 | avg_loss=0.1314 | lr=1.43e-05 | 1538s (eta 769s)
+step  100/120 | avg_loss=0.1263 | lr=4.07e-06 | 1929s (eta 386s)
+step  120/120 | avg_loss=0.1084 | lr=9.49e-09 | 2303s (eta 0s)
+Saved /root/t/debug_static12/runs/flat12_seed43_s2/final in 2303.7s
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 311 rows in 39.2s | top1=255/311 (81.99%) -> /root/t/debug_static12/preds/flat12_seed43-val.jsonl
+[eval] 308 rows in 37.0s | top1=255/308 (82.79%) -> /root/t/debug_static12/preds/flat12_seed43-test.jsonl
+=== Flat->Flat Static-12 seed43 (240 steps) ===
+  Top1=82.79% | Cat3Acc=91.56% | MacF1(12)=79.15% | Bug11(Mic/Mac)=80.00/78.26 | MacPR-AUC=87.32% | BugRec=95.73% | ClnSpec=87.63% | XCatErr=2.37%
+=== [Tree->Skip Static-12 seed43] Stage 1 Clean 3-Way Tree (120 steps, LR=1e-4) ===
+[train] /root/t/debug_static12/data/tree100-train.jsonl | n=2528 trunc=11 mean_len=322.3 | MAX_STEPS=120 LR=0.0001 SEED=43
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/120 | avg_loss=0.7665 | lr=1.67e-05 | 17s (eta 2014s)
+step   20/120 | avg_loss=0.5277 | lr=9.68e-05 | 282s (eta 1409s)
+step   40/120 | avg_loss=0.3080 | lr=8.07e-05 | 567s (eta 1133s)
+step   60/120 | avg_loss=0.2485 | lr=5.55e-05 | 850s (eta 850s)
+step   80/120 | avg_loss=0.2260 | lr=2.87e-05 | 1133s (eta 566s)
+step  100/120 | avg_loss=0.1994 | lr=8.14e-06 | 1416s (eta 283s)
+step  120/120 | avg_loss=0.1653 | lr=1.90e-08 | 1696s (eta 0s)
+Saved /root/t/debug_static12/runs/tree12_seed43_s1/final in 1696.4s
+=== [Tree->Skip Static-12 seed43] Validation-Only Stage-1 Gate Check ===
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 519 rows in 44.3s | top1=449/519 (86.51%) -> /root/t/debug_static12/preds/tree12_seed43-val.jsonl
+=== VALIDATION-ONLY STATIC-12 TREE GATE (/root/t/debug_static12/preds/tree12_seed43-val.jsonl) ===
+  [PASS] L1_category            | Acc = 90.35% (281/311)
+  [PASS] L2_reference_error     | Acc = 88.24% (90/102)
+  [FAIL] L2_syntax_error        | Acc = 73.58% (78/106)
+  --> Overall Static-12 Gate (>=85% all nodes): PARTIAL/FAILED
+=== [Tree->Skip Static-12 seed43] Stage 2 Closed-Set Skip (120 steps, LR=5e-5) ===
+[train] /root/t/debug_static12/data/flat100-train.jsonl | n=1502 trunc=21 mean_len=480.0 | MAX_STEPS=120 LR=5e-05 SEED=1043
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+[train] Continuing from INIT: /root/t/debug_static12/runs/tree12_seed43_s1/final
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/120 | avg_loss=0.5401 | lr=8.33e-06 | 20s (eta 2410s)
+step   20/120 | avg_loss=0.3260 | lr=4.84e-05 | 387s (eta 1936s)
+step   40/120 | avg_loss=0.2892 | lr=4.04e-05 | 772s (eta 1544s)
+step   60/120 | avg_loss=0.2728 | lr=2.78e-05 | 1154s (eta 1154s)
+step   80/120 | avg_loss=0.1950 | lr=1.43e-05 | 1539s (eta 769s)
+step  100/120 | avg_loss=0.1782 | lr=4.07e-06 | 1930s (eta 386s)
+step  120/120 | avg_loss=0.1596 | lr=9.49e-09 | 2304s (eta 0s)
+Saved /root/t/debug_static12/runs/skip12_seed43_s2/final in 2304.5s
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 311 rows in 39.2s | top1=256/311 (82.32%) -> /root/t/debug_static12/preds/skip12_seed43-val.jsonl
+[eval] 308 rows in 37.0s | top1=250/308 (81.17%) -> /root/t/debug_static12/preds/skip12_seed43-test.jsonl
+=== Tree->Skip Static-12 seed43 (240 steps) ===
+  Top1=81.17% | Cat3Acc=90.26% | MacF1(12)=76.03% | Bug11(Mic/Mac)=77.73/74.88 | MacPR-AUC=85.86% | BugRec=94.79% | ClnSpec=88.66% | XCatErr=3.79%
+=== [Flat->Flat Static-12 seed44] Stage 1 (120 steps, LR=1e-4) ===
+[train] /root/t/debug_static12/data/flat100-train.jsonl | n=1502 trunc=21 mean_len=480.0 | MAX_STEPS=120 LR=0.0001 SEED=44
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/120 | avg_loss=1.6168 | lr=1.67e-05 | 22s (eta 2609s)
+step   20/120 | avg_loss=0.8382 | lr=9.68e-05 | 385s (eta 1926s)
+step   40/120 | avg_loss=0.4633 | lr=8.07e-05 | 769s (eta 1538s)
+step   60/120 | avg_loss=0.3602 | lr=5.55e-05 | 1158s (eta 1158s)
+step   80/120 | avg_loss=0.3079 | lr=2.87e-05 | 1541s (eta 770s)
+step  100/120 | avg_loss=0.2726 | lr=8.14e-06 | 1928s (eta 386s)
+step  120/120 | avg_loss=0.2005 | lr=1.90e-08 | 2316s (eta 0s)
+Saved /root/t/debug_static12/runs/flat12_seed44_s1/final in 2316.2s
+=== [Flat->Flat Static-12 seed44] Stage 2 (120 steps, LR=5e-5) ===
+[train] /root/t/debug_static12/data/flat100-train.jsonl | n=1502 trunc=21 mean_len=480.0 | MAX_STEPS=120 LR=5e-05 SEED=1044
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+[train] Continuing from INIT: /root/t/debug_static12/runs/flat12_seed44_s1/final
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/120 | avg_loss=0.2378 | lr=8.33e-06 | 22s (eta 2673s)
+step   20/120 | avg_loss=0.2172 | lr=4.84e-05 | 386s (eta 1930s)
+step   40/120 | avg_loss=0.2216 | lr=4.04e-05 | 774s (eta 1549s)
+step   60/120 | avg_loss=0.2045 | lr=2.78e-05 | 1167s (eta 1167s)
+step   80/120 | avg_loss=0.1392 | lr=1.43e-05 | 1554s (eta 777s)
+step  100/120 | avg_loss=0.1220 | lr=4.07e-06 | 1939s (eta 388s)
+step  120/120 | avg_loss=0.0891 | lr=9.49e-09 | 2321s (eta 0s)
+Saved /root/t/debug_static12/runs/flat12_seed44_s2/final in 2321.8s
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 311 rows in 39.1s | top1=257/311 (82.64%) -> /root/t/debug_static12/preds/flat12_seed44-val.jsonl
+[eval] 308 rows in 37.0s | top1=258/308 (83.77%) -> /root/t/debug_static12/preds/flat12_seed44-test.jsonl
+=== Flat->Flat Static-12 seed44 (240 steps) ===
+  Top1=83.77% | Cat3Acc=90.91% | MacF1(12)=81.35% | Bug11(Mic/Mac)=81.82/80.75 | MacPR-AUC=88.13% | BugRec=93.36% | ClnSpec=89.69% | XCatErr=1.90%
+=== [Tree->Skip Static-12 seed44] Stage 1 Clean 3-Way Tree (120 steps, LR=1e-4) ===
+[train] /root/t/debug_static12/data/tree100-train.jsonl | n=2528 trunc=11 mean_len=322.3 | MAX_STEPS=120 LR=0.0001 SEED=44
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/120 | avg_loss=1.0879 | lr=1.67e-05 | 18s (eta 2150s)
+step   20/120 | avg_loss=0.4819 | lr=9.68e-05 | 282s (eta 1409s)
+step   40/120 | avg_loss=0.2975 | lr=8.07e-05 | 562s (eta 1124s)
+step   60/120 | avg_loss=0.2745 | lr=5.55e-05 | 846s (eta 846s)
+step   80/120 | avg_loss=0.2236 | lr=2.87e-05 | 1139s (eta 570s)
+step  100/120 | avg_loss=0.1597 | lr=8.14e-06 | 1419s (eta 284s)
+step  120/120 | avg_loss=0.1534 | lr=1.90e-08 | 1701s (eta 0s)
+Saved /root/t/debug_static12/runs/tree12_seed44_s1/final in 1701.3s
+=== [Tree->Skip Static-12 seed44] Validation-Only Stage-1 Gate Check ===
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 519 rows in 44.4s | top1=451/519 (86.90%) -> /root/t/debug_static12/preds/tree12_seed44-val.jsonl
+=== VALIDATION-ONLY STATIC-12 TREE GATE (/root/t/debug_static12/preds/tree12_seed44-val.jsonl) ===
+  [PASS] L1_category            | Acc = 89.71% (279/311)
+  [PASS] L2_reference_error     | Acc = 89.22% (91/102)
+  [FAIL] L2_syntax_error        | Acc = 76.42% (81/106)
+  --> Overall Static-12 Gate (>=85% all nodes): PARTIAL/FAILED
+=== [Tree->Skip Static-12 seed44] Stage 2 Closed-Set Skip (120 steps, LR=5e-5) ===
+[train] /root/t/debug_static12/data/flat100-train.jsonl | n=1502 trunc=21 mean_len=480.0 | MAX_STEPS=120 LR=5e-05 SEED=1044
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+[train] Continuing from INIT: /root/t/debug_static12/runs/tree12_seed44_s1/final
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 40,370,176 || all params: 7,655,986,688 || trainable%: 0.5273
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/120 | avg_loss=0.3769 | lr=8.33e-06 | 23s (eta 2685s)
+step   20/120 | avg_loss=0.3203 | lr=4.84e-05 | 387s (eta 1937s)
+step   40/120 | avg_loss=0.2839 | lr=4.04e-05 | 777s (eta 1555s)
+step   60/120 | avg_loss=0.2690 | lr=2.78e-05 | 1172s (eta 1172s)
+step   80/120 | avg_loss=0.1880 | lr=1.43e-05 | 1560s (eta 780s)
+step  100/120 | avg_loss=0.1664 | lr=4.07e-06 | 1948s (eta 390s)
+step  120/120 | avg_loss=0.1354 | lr=9.49e-09 | 2332s (eta 0s)
+Saved /root/t/debug_static12/runs/skip12_seed44_s2/final in 2332.0s
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/rotary' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/activation' because Hugging Face Hub is in offline mode.
+WARNING:kernels._internals.hf_hub:Skipping publisher trust check for 'kernels-community/liger-kernels' because Hugging Face Hub is in offline mode.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 311 rows in 39.3s | top1=256/311 (82.32%) -> /root/t/debug_static12/preds/skip12_seed44-val.jsonl
+[eval] 308 rows in 37.2s | top1=257/308 (83.44%) -> /root/t/debug_static12/preds/skip12_seed44-test.jsonl
+=== Tree->Skip Static-12 seed44 (240 steps) ===
+  Top1=83.44% | Cat3Acc=90.91% | MacF1(12)=79.68% | Bug11(Mic/Mac)=80.76/78.81 | MacPR-AUC=85.40% | BugRec=94.79% | ClnSpec=89.69% | XCatErr=3.32%
+=== Generating Static-12 Automated Paired Bootstrap Tables ===
+# DebugBench Static-12 Closed-Set Code Defect Diagnosis (Qwen2.5-Coder-7B-Instruct, 3 Seeds, Mirrored 120+120 = 240 Steps)
+| Run / Model | Total Steps | Top-1 (12) | Cat3 Acc | Mac-F1 (12) | Bug11 Mic/Mac | Mac PR-AUC | BugRec | ClnSpec | XCatErr |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| Zero-Shot Qwen2.5-Coder-7B | 0 | 46.43% | 59.42% | 27.84% | 30.82 / 24.75 | 45.01% | 44.08% | 98.97% | 2.84% |
+| Flat->Flat Static-12 (seed 42) | 240 | 84.09% | 90.26% | 82.14% | 82.74 / 81.70 | 88.37% | 94.31% | 86.60% | 2.37% |
+| Flat->Flat Static-12 (seed 43) | 240 | 82.79% | 91.56% | 79.15% | 80.00 / 78.26 | 87.32% | 95.73% | 87.63% | 2.37% |
+| Flat->Flat Static-12 (seed 44) | 240 | 83.77% | 90.91% | 81.35% | 81.82 / 80.75 | 88.13% | 93.36% | 89.69% | 1.90% |
+| **Flat->Flat Static-12 MEAN** | 240 | 83.55% | 90.91% | 80.88% | 81.52 / 80.24 | 87.94% | 94.47% | 87.97% | 2.21% |
+| Tree->Skip Static-12 (seed 42) | 240 | 83.44% | 91.23% | 80.49% | 81.50 / 79.82 | 85.74% | 95.73% | 85.57% | 1.90% |
+| Tree->Skip Static-12 (seed 43) | 240 | 81.17% | 90.26% | 76.03% | 77.73 / 74.88 | 85.86% | 94.79% | 88.66% | 3.79% |
+| Tree->Skip Static-12 (seed 44) | 240 | 83.44% | 90.91% | 79.68% | 80.76 / 78.81 | 85.40% | 94.79% | 89.69% | 3.32% |
+| **Tree->Skip Static-12 MEAN** | 240 | 82.68% | 90.80% | 78.73% | 79.99 / 77.84 | 85.67% | 95.10% | 87.97% | 3.00% |
+### Paired Bootstrap Delta (Tree->Skip minus Flat->Flat, 10,000 resamples)
+| Metric | Mean Delta (pp) | 95% CI (pp) | Two-Sided p |
+| :--- | :---: | :---: | :---: |
+| top1 | -0.87 | [-2.81, +0.97] | 0.3768 |
+| cat3_acc | -0.11 | [-1.52, +1.41] | 0.8964 |
+| mac12 | -2.17 | [-4.87, +0.38] | 0.0984 |
+| mic11 | -1.53 | [-3.96, +0.73] | 0.1862 |
+| mac11 | -2.42 | [-5.31, +0.28] | 0.0812 |
+| bug_rec | +0.63 | [-0.89, +2.17] | 0.4656 |
+| clean_spec | -0.01 | [-2.04, +2.20] | 1.0000 |
+| xcat_bug_rate | +0.79 | [-0.32, +1.96] | 0.1958 |
+STATIC12_ALL_DONE
+END_STATIC12: Fri Dec 11 12:30:12 UTC 2026

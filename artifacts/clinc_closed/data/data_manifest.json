@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "path": "flat5_s0-train.jsonl",
+      "rows": 800,
+      "sha256": "c56078e40776472c25a9d2b612dbbab2aada17acf6adff68e61a2fd23a744487"
+    },
+    {
+      "path": "tree5_s0-train.jsonl",
+      "rows": 1550,
+      "sha256": "cbc13d7d93549e2d1f18bb2488e8ce08687a33d2df07f6edbbc8ea7ec74aad3a"
+    },
+    {
+      "path": "flat5_s1-train.jsonl",
+      "rows": 800,
+      "sha256": "3cada92b7576391ddccd29cc3c251abc167e4506fbbd71c3b7ddb4f3c6d00234"
+    },
+    {
+      "path": "tree5_s1-train.jsonl",
+      "rows": 1550,
+      "sha256": "350d1230d95884497c1090ad8dffb9e7d4d632a03c33ff7b226477e431aafd62"
+    },
+    {
+      "path": "flat5_s2-train.jsonl",
+      "rows": 800,
+      "sha256": "93dca20483c14653025d2e1a00525c2b24645c20bf3de89bebe7d0e13a09d3c3"
+    },
+    {
+      "path": "tree5_s2-train.jsonl",
+      "rows": 1550,
+      "sha256": "203d7b5a55a90e6a56ea99d8e31d94ec6856960b041b7ac29ba5ce6cf3f643ee"
+    },
+    {
+      "path": "flat-val.jsonl",
+      "rows": 3100,
+      "sha256": "7c89f8983062938480f61a2fc97f88786e0e0f160a74ddcaa41a217c890cd929"
+    },
+    {
+      "path": "flat-test.jsonl",
+      "rows": 5500,
+      "sha256": "df51e83de2d7ecc9b2ccffb7a45aa0cf1981daa89c8c7439e88bfdda2bb08235"
+    },
+    {
+      "path": "tree-val.jsonl",
+      "rows": 6100,
+      "sha256": "ec10d9b10eac4ea68a7cd03760cfe590dcd32bf35687f892c9e64e2cac7288d4"
+    }
+  ]
+}

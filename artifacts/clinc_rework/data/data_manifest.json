@@ -1,0 +1,75 @@
+{
+  "files": [
+    {
+      "path": "flat5_s0-train.jsonl",
+      "rows": 800,
+      "sha256": "114f5f3a9546a65715bed552f4fa6d8cb521e2f67d14b9d8cb83a95c8632b5f4"
+    },
+    {
+      "path": "tree5_s0-train.jsonl",
+      "rows": 1550,
+      "sha256": "574fb2f9b9e51a9004eebb937c331a203eeb351249e8fce34232ceeee8bc8084"
+    },
+    {
+      "path": "flat5_s1-train.jsonl",
+      "rows": 800,
+      "sha256": "9efad30a4ba268f0769fdb0e88bfa3dfec480117e19e570784be673ebaea4c7d"
+    },
+    {
+      "path": "tree5_s1-train.jsonl",
+      "rows": 1550,
+      "sha256": "86aad41ecbc8ac6d1b51d4f4d593b558e4ee7eaf05ab2e519687ce50ca0ecf7d"
+    },
+    {
+      "path": "flat5_s2-train.jsonl",
+      "rows": 800,
+      "sha256": "6f5f96b9d80bd9c784d1a19a096a78e55785c90c63ee783ea9033b13bc2449ac"
+    },
+    {
+      "path": "tree5_s2-train.jsonl",
+      "rows": 1550,
+      "sha256": "51c6c13635bc4f69f1c688650c49b310d772c7abab32a6a3d7e0bac655ae6981"
+    },
+    {
+      "path": "flat-val.jsonl",
+      "rows": 3100,
+      "sha256": "6bc51060922b8ffbd9aef79042562a67370998278c01335780ee700ba6e761b6"
+    },
+    {
+      "path": "flat-test.jsonl",
+      "rows": 5500,
+      "sha256": "1a6c853d69080c2d7e27300488cc86f2ec44a2db8ddfa7f9af0e68d8325ebd5b"
+    },
+    {
+      "path": "tree-val.jsonl",
+      "rows": 6100,
+      "sha256": "ec10d9b10eac4ea68a7cd03760cfe590dcd32bf35687f892c9e64e2cac7288d4"
+    }
+  ],
+  "subsets": {
+    "s0": {
+      "index_file": "clinc150_5shot_s0.json",
+      "total": 800,
+      "in_scope": 750,
+      "oos": 50,
+      "flat_rows": 800,
+      "tree_rows": 1550
+    },
+    "s1": {
+      "index_file": "clinc150_5shot_s1.json",
+      "total": 800,
+      "in_scope": 750,
+      "oos": 50,
+      "flat_rows": 800,
+      "tree_rows": 1550
+    },
+    "s2": {
+      "index_file": "clinc150_5shot_s2.json",
+      "total": 800,
+      "in_scope": 750,
+      "oos": 50,
+      "flat_rows": 800,
+      "tree_rows": 1550
+    }
+  }
+}

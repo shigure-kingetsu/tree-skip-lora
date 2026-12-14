@@ -1,0 +1,9 @@
+{
+  "val_path": "/root/t/rework_r2/clinc/preds/skip5_oos625_s2_tree-val.jsonl",
+  "l1_acc": 0.9516129032258065,
+  "l1_oos_rec": 0.77,
+  "l1_oos_prec": 0.8020833333333334,
+  "l1_oos_f1": 0.7857142857142857,
+  "l2_acc": 0.9776666666666667,
+  "passed": true
+}

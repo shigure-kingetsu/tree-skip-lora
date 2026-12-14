@@ -1,0 +1,25 @@
+{
+  "val_path": "/root/t/debug_clean16/preds/tree16_100_seed42-val.jsonl",
+  "tasks": {
+    "L1_category": {
+      "correct": 301,
+      "total": 395,
+      "acc": 0.7620253164556962
+    },
+    "L2_logic_error": {
+      "correct": 46,
+      "total": 84,
+      "acc": 0.5476190476190477
+    },
+    "L2_reference_error": {
+      "correct": 90,
+      "total": 102,
+      "acc": 0.8823529411764706
+    },
+    "L2_syntax_error": {
+      "correct": 81,
+      "total": 106,
+      "acc": 0.7641509433962265
+    }
+  }
+}

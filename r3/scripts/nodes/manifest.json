@@ -1,0 +1,174 @@
+{
+ "test_all.jsonl": {
+  "rows": 2860,
+  "sha256": "3a7c15973e96e0cd9b8413371bc9a662f430ad0db71062eb70336052212bd6e3"
+ },
+ "seed1/base.jsonl": {
+  "rows": 1600,
+  "sha256": "915c3cd9b9c0c1a9c452d94f88e03d5bb13e3e0f655e65a1a633964aadbc345f"
+ },
+ "seed1/new_compat.jsonl": {
+  "rows": 400,
+  "sha256": "04e022184cd18db15247f8c5e8524d5dfa286b7e1991577a2cb5d1038711ccb8"
+ },
+ "seed1/new_olid.jsonl": {
+  "rows": 400,
+  "sha256": "c16337297fb2ca948cb56f5db9747b4f65c416fb4e22adbeaad9771a3ebeefcf"
+ },
+ "seed1/mix_compat.jsonl": {
+  "rows": 800,
+  "sha256": "748387ee882b807348bb01b563740388b0a2a3e5d8782495137ea7a1f096ceca"
+ },
+ "seed1/mix_olid.jsonl": {
+  "rows": 800,
+  "sha256": "e33da69704d9d2fa3b25482013a70a6e769995e60aa20e7cb7c2be1113d9f70f"
+ },
+ "seed1/new_node": "determiner_noun_agreement",
+ "seed2/base.jsonl": {
+  "rows": 1600,
+  "sha256": "97f6b93f9639407141045d94d1181d23eee7e4ad64be3eca5cc074dd7f334d2a"
+ },
+ "seed2/new_compat.jsonl": {
+  "rows": 400,
+  "sha256": "33589e3430df0b08e905dc88888164e85f030bd8ed645c14a3958d118d2afa5b"
+ },
+ "seed2/new_olid.jsonl": {
+  "rows": 400,
+  "sha256": "a34e9935655ce2f90dea3b545a4aa7c27379dfbf30b5660077dc6c7d2a331240"
+ },
+ "seed2/mix_compat.jsonl": {
+  "rows": 800,
+  "sha256": "06422b42c40ae09c16a6e3fa6000136e591d0614a721a7881627e3d715ad5512"
+ },
+ "seed2/mix_olid.jsonl": {
+  "rows": 800,
+  "sha256": "5779ab59158ccdfd76c85b410f329beb97a37697a3206d5cac58619604e09737"
+ },
+ "seed2/new_node": "subject_verb_agreement",
+ "seed3/base.jsonl": {
+  "rows": 1600,
+  "sha256": "a2e98634ffd7ae3718c8028aacc5109f16864d8439fb96eef7031aa37c52ac2b"
+ },
+ "seed3/new_compat.jsonl": {
+  "rows": 400,
+  "sha256": "a69a0da8fd31fee879c8d1f36abfa9815378e9779925474d3e71f66026ff814f"
+ },
+ "seed3/new_olid.jsonl": {
+  "rows": 400,
+  "sha256": "47238fd5303fc55be54822e651d74c08fdf3859260c32482f64d6fcda4a00135"
+ },
+ "seed3/mix_compat.jsonl": {
+  "rows": 800,
+  "sha256": "e7a5223afd46bca89c3788d3b61902f7ea3a57bd8b4f731d02c5296b03eec014"
+ },
+ "seed3/mix_olid.jsonl": {
+  "rows": 800,
+  "sha256": "f541ba36c7a0a175567bd2c98d16e15a3a47d081c8c38578a5d3455af682bc6b"
+ },
+ "seed3/new_node": "argument_structure",
+ "seed4/base.jsonl": {
+  "rows": 1600,
+  "sha256": "610f4eed4e7a9cf04c4ff822c98765438deae65f719233f3630c0c148a62f20f"
+ },
+ "seed4/new_compat.jsonl": {
+  "rows": 400,
+  "sha256": "375510e6784b61149d0bb6146e10a7832d34aa3eb3c077c79534ca12fc38e950"
+ },
+ "seed4/new_olid.jsonl": {
+  "rows": 400,
+  "sha256": "e569b691612199d9109e2326293fe8ea3a83247f82e45b0afa0214fcd58aac4b"
+ },
+ "seed4/mix_compat.jsonl": {
+  "rows": 800,
+  "sha256": "31a224530e7bb52accbbb75d76509e5bc62ec7e936659a9be3244a3075e2cc0d"
+ },
+ "seed4/mix_olid.jsonl": {
+  "rows": 800,
+  "sha256": "cdcd80101f7509eed762f34496eacea7317a7948d7c5a5eb8db03ce81f517a56"
+ },
+ "seed4/new_node": "filler_gap_dependency",
+ "seed5/base.jsonl": {
+  "rows": 1600,
+  "sha256": "4f2ee7ca19f477b18fbf908a6c6aefdf0b2675e19c604b18351cb6914ee73eb0"
+ },
+ "seed5/new_compat.jsonl": {
+  "rows": 400,
+  "sha256": "abf8126cb54c5a59adb9bf2751c7ecb1fece48bd1d5b90f1b5553898aec67bcd"
+ },
+ "seed5/new_olid.jsonl": {
+  "rows": 400,
+  "sha256": "d1e775ed265fa4b40fd0f13fe8f98d0ed74f7057ed0d785b9954d1f9d3f111a3"
+ },
+ "seed5/mix_compat.jsonl": {
+  "rows": 800,
+  "sha256": "aeea89f880a07f145c19c0ef777686a056eafed0cdc5da0fbbc38dcaf82b6d67"
+ },
+ "seed5/mix_olid.jsonl": {
+  "rows": 800,
+  "sha256": "1e38560469bb66bd43ff3ec6ea9155b4787622074c161c8f81cb9a27c19607c3"
+ },
+ "seed5/new_node": "island_effects",
+ "seed6/base.jsonl": {
+  "rows": 1600,
+  "sha256": "c4f1c6d794e5ba7ea5f82b00cf880d205f5dcd102031eb1e79991faade508f27"
+ },
+ "seed6/new_compat.jsonl": {
+  "rows": 400,
+  "sha256": "f7d540bb084c92cfe59487cd7b1a64265e9c6812d0e28c7d91da3ac961bc24b8"
+ },
+ "seed6/new_olid.jsonl": {
+  "rows": 400,
+  "sha256": "8a4fe1c210447c9fd04c3d81c19a606461e07a2fa99f287f193ddf12b44460ef"
+ },
+ "seed6/mix_compat.jsonl": {
+  "rows": 800,
+  "sha256": "6f2a251f13bb35f1cf8d9bdbfb665f8c8a28476feda7b004fbe38a52699125c2"
+ },
+ "seed6/mix_olid.jsonl": {
+  "rows": 800,
+  "sha256": "fb5f1ae7fd935595ad0f2f9f5deb5d4a20dd2dd706f9c46ecfd8bdc534ea923d"
+ },
+ "seed6/new_node": "determiner_noun_agreement",
+ "seed7/base.jsonl": {
+  "rows": 1600,
+  "sha256": "914c01b5da00e5657cc41ac107c1db219e4bf1fdd2248ac0400e655d04c5f7b3"
+ },
+ "seed7/new_compat.jsonl": {
+  "rows": 400,
+  "sha256": "19520807e05eb4d7252e03dd65d5504d0548539b8950caf66478b89a3f1a5e56"
+ },
+ "seed7/new_olid.jsonl": {
+  "rows": 400,
+  "sha256": "1ab685dce4728f6f561aecbfb22573d4e811b895eb2da45ed53e1a71d4be4f67"
+ },
+ "seed7/mix_compat.jsonl": {
+  "rows": 800,
+  "sha256": "6c04b7068ffe45c8a7a4355d9785ac43d9c499c64186c005b5194d992f88b042"
+ },
+ "seed7/mix_olid.jsonl": {
+  "rows": 800,
+  "sha256": "d0a034d04c32e9f4b15ad20d2f86d5914837c6044fe76e75d60d778e6b6bd642"
+ },
+ "seed7/new_node": "subject_verb_agreement",
+ "seed8/base.jsonl": {
+  "rows": 1600,
+  "sha256": "a16abf87ce6d8042f1ab2067c95d05f096faef185279d0e3666ef1be27954000"
+ },
+ "seed8/new_compat.jsonl": {
+  "rows": 400,
+  "sha256": "161792a4b0b5f0dfcf97b7e218ba5123dcee4a3aabdc00ecb72328cc57de1f3e"
+ },
+ "seed8/new_olid.jsonl": {
+  "rows": 400,
+  "sha256": "d84bc9223503e41a9f8a853d6f791f6d1691c2911ea4c4c5497c0303b7f31074"
+ },
+ "seed8/mix_compat.jsonl": {
+  "rows": 800,
+  "sha256": "f1da0d0d21cce6dc005c268bf323a3f11ed83f3d6602c0cb7db66463bd5337fd"
+ },
+ "seed8/mix_olid.jsonl": {
+  "rows": 800,
+  "sha256": "4775f89047c5ac40ab57996fa3082ad3803fe3aeae7afd3dd919e5e0d9593b31"
+ },
+ "seed8/new_node": "argument_structure"
+}

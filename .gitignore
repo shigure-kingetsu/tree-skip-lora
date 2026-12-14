@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+/runs/
+/preds/
+/results/
+/data/
+*.safetensors
+*.gguf
+.env
+*.keys.json
+/report/.build/

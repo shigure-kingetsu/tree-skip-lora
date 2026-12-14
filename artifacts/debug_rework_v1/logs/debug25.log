@@ -1,0 +1,111 @@
+START_DEBUG25: Thu Dec 10 20:29:21 UTC 2026
+=== 0. Zero-Shot Baseline ===
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 737 rows in 101.2s | top1=151/737 (20.49%) -> /root/t/debug_rework/preds/zeroshot-test.jsonl
+=== Zero-Shot Qwen3.5-4B ===
+  Top1=20.49% | Cat5Acc=27.54% | MacF1(19)=10.19% | Bug18(Mic/Mac)=13.43/8.93 | MacPR-AUC=19.04% | BugRec=45.16% | ClnSpec=90.72% | XCatBugErr=27.19%
+=== [Flat->Flat 25_s0] Stage 1 (60 steps, LR=1.5e-4, seed=42) ===
+[train] /root/t/debug_rework/data/flat25_s0-train.jsonl | n=803 truncated=96 mean_len=708.8 | MAX_STEPS=60 LR=0.00015 SEED=42
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 21,233,664 || all params: 4,226,984,960 || trainable%: 0.5023
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/60 | avg_loss=1.7305 | lr=5.00e-05 | 21s (eta 1233s)
+step   20/60 | avg_loss=1.0042 | lr=1.23e-04 | 396s (eta 792s)
+step   40/60 | avg_loss=0.5926 | lr=4.49e-05 | 788s (eta 394s)
+step   60/60 | avg_loss=0.4715 | lr=1.14e-07 | 1183s (eta 0s)
+Saved /root/t/debug_rework/runs/flat25_s0_s1/final in 1183.3s
+=== [Flat->Flat 25_s0] Stage 2 (60 steps, LR=6e-5, INIT=s1/final) ===
+[train] /root/t/debug_rework/data/flat25_s0-train.jsonl | n=803 truncated=96 mean_len=708.8 | MAX_STEPS=60 LR=6e-05 SEED=1042
+[train] Continuing from INIT adapter: /root/t/debug_rework/runs/flat25_s0_s1/final
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 21,233,664 || all params: 4,226,984,960 || trainable%: 0.5023
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/60 | avg_loss=0.3278 | lr=2.00e-05 | 22s (eta 1287s)
+step   20/60 | avg_loss=0.4531 | lr=4.91e-05 | 394s (eta 789s)
+step   40/60 | avg_loss=0.3382 | lr=1.79e-05 | 787s (eta 394s)
+step   60/60 | avg_loss=0.2318 | lr=4.56e-08 | 1184s (eta 0s)
+Saved /root/t/debug_rework/runs/flat25_s0_s2/final in 1184.4s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 719 rows in 97.7s | top1=348/719 (48.40%) -> /root/t/debug_rework/preds/flat25_s0-val.jsonl
+[eval] 737 rows in 96.6s | top1=352/737 (47.76%) -> /root/t/debug_rework/preds/flat25_s0-test.jsonl
+=== Flat->Flat 25_s0 (120 steps) ===
+  Top1=47.76% | Cat5Acc=71.91% | MacF1(19)=45.88% | Bug18(Mic/Mac)=44.68/44.86 | MacPR-AUC=48.87% | BugRec=90.31% | ClnSpec=77.32% | XCatBugErr=19.22%
+=== [Tree->Skip 25_s0] Stage 1 Clean 5-Way Tree (60 steps, LR=1.5e-4, seed=42) ===
+[train] /root/t/debug_rework/data/tree25_s0-train.jsonl | n=1483 truncated=18 mean_len=443.2 | MAX_STEPS=60 LR=0.00015 SEED=42
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 21,233,664 || all params: 4,226,984,960 || trainable%: 0.5023
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/60 | avg_loss=0.8218 | lr=5.00e-05 | 15s (eta 914s)
+step   20/60 | avg_loss=0.5635 | lr=1.23e-04 | 271s (eta 542s)
+step   40/60 | avg_loss=0.4432 | lr=4.49e-05 | 549s (eta 275s)
+step   60/60 | avg_loss=0.3286 | lr=1.14e-07 | 822s (eta 0s)
+Saved /root/t/debug_rework/runs/tree25_s0_s1/final in 822.2s
+=== [Tree->Skip 25_s0] Validation-Only Stage-1 Gate Check ===
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 1335 rows in 118.8s | top1=865/1335 (64.79%) -> /root/t/debug_rework/preds/tree25_s0-val.jsonl
+=== VALIDATION-ONLY TREE GATE (/root/t/debug_rework/preds/tree25_s0-val.jsonl) ===
+  L1_category            | Acc = 68.43% (492/719)
+  L2_logic_error         | Acc = 47.62% (40/84)
+  L2_multiple_error      | Acc = 51.85% (168/324)
+  L2_reference_error     | Acc = 90.20% (92/102)
+  L2_syntax_error        | Acc = 68.87% (73/106)
+=== [Tree->Skip 25_s0] Stage 2 Closed-Set Skip (60 steps, LR=6e-5, INIT=tree_s1/final) ===
+[train] /root/t/debug_rework/data/flat25_s0-train.jsonl | n=803 truncated=96 mean_len=708.8 | MAX_STEPS=60 LR=6e-05 SEED=1042
+[train] Continuing from INIT adapter: /root/t/debug_rework/runs/tree25_s0_s1/final
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 21,233,664 || all params: 4,226,984,960 || trainable%: 0.5023
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/60 | avg_loss=0.5754 | lr=2.00e-05 | 22s (eta 1290s)
+step   20/60 | avg_loss=0.6235 | lr=4.91e-05 | 395s (eta 791s)
+step   40/60 | avg_loss=0.4403 | lr=1.79e-05 | 789s (eta 395s)
+step   60/60 | avg_loss=0.3368 | lr=4.56e-08 | 1187s (eta 0s)
+Saved /root/t/debug_rework/runs/skip25_s0_s2/final in 1186.9s
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[eval] 719 rows in 96.9s | top1=346/719 (48.12%) -> /root/t/debug_rework/preds/skip25_s0-val.jsonl
+[eval] 737 rows in 97.0s | top1=350/737 (47.49%) -> /root/t/debug_rework/preds/skip25_s0-test.jsonl
+=== Tree->Skip 25_s0 (120 steps) ===
+  Top1=47.49% | Cat5Acc=70.28% | MacF1(19)=45.96% | Bug18(Mic/Mac)=44.16/44.84 | MacPR-AUC=47.49% | BugRec=91.72% | ClnSpec=76.29% | XCatBugErr=22.34%
+=== [Flat->Flat 25_s1] Stage 1 (60 steps, LR=1.5e-4, seed=43) ===
+[train] /root/t/debug_rework/data/flat25_s1-train.jsonl | n=794 truncated=50 mean_len=682.3 | MAX_STEPS=60 LR=0.00015 SEED=43
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 21,233,664 || all params: 4,226,984,960 || trainable%: 0.5023
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/60 | avg_loss=1.6103 | lr=5.00e-05 | 21s (eta 1246s)
+step   20/60 | avg_loss=0.9800 | lr=1.23e-04 | 388s (eta 777s)
+step   40/60 | avg_loss=0.5907 | lr=4.49e-05 | 769s (eta 384s)
+step   60/60 | avg_loss=0.4618 | lr=1.14e-07 | 1156s (eta 0s)
+Saved /root/t/debug_rework/runs/flat25_s1_s1/final in 1156.1s
+=== [Flat->Flat 25_s1] Stage 2 (60 steps, LR=6e-5, INIT=s1/final) ===
+[train] /root/t/debug_rework/data/flat25_s1-train.jsonl | n=794 truncated=50 mean_len=682.3 | MAX_STEPS=60 LR=6e-05 SEED=1043
+[train] Continuing from INIT adapter: /root/t/debug_rework/runs/flat25_s1_s1/final
+/root/t/.venv/lib/python3.12/site-packages/transformers/modeling_utils.py:3206: FutureWarning: `gradient_checkpointing_enable` is deprecated and will be removed in v6. Use `activation_checkpointing_enable` instead.
+  warnings.warn(
+trainable params: 21,233,664 || all params: 4,226,984,960 || trainable%: 0.5023
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is either not installed or doesn't support the device or the arguments of the inputs. This is correct but much slower.
+/root/t/.venv/lib/python3.12/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+step    1/60 | avg_loss=0.4697 | lr=2.00e-05 | 20s (eta 1205s)
+step   20/60 | avg_loss=0.4596 | lr=4.91e-05 | 386s (eta 772s)

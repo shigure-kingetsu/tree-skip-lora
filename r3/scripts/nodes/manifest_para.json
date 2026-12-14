@@ -1,0 +1,58 @@
+{
+ "seed1": {
+  "para_node": "subject_verb_agreement",
+  "fresh_pairs": 5417,
+  "new_para": "e0a415024c51588ddadaf97a569dd0e7e55a50bfa034f8f73fac8775191bae99",
+  "mix_para": "3233083b6b76a51e6fd49d9ebbc42b45fc1744cda2a9d3e3d9b6cf4f6086b788",
+  "test_para": "6a48c0e12ef580e4c9611af51e447053529e0ffbd27bd66677ec4bee8fc95b72"
+ },
+ "seed2": {
+  "para_node": "argument_structure",
+  "fresh_pairs": 6406,
+  "new_para": "89a80c3247dc9942b9d01ba3abd014e3c2fd0bff705e1d7345529d7e0adf7b1e",
+  "mix_para": "4b22d42f6bf3cef8c75b3a41a7f239caa622430cc2d94818935b023cb17f06cb",
+  "test_para": "7bf199bdea5623cdbdcf515b63265bce2b74a1878574e7269bba8dcae66c42a9"
+ },
+ "seed3": {
+  "para_node": "filler_gap_dependency",
+  "fresh_pairs": 6396,
+  "new_para": "f67b529f98f4a45bf4977b4879b0a23eaf43f807811bd3cf4c46c360beb6f302",
+  "mix_para": "62405cb93c6477b17a7dfd2f394c00372e28e2fa5a4b4083353a7fbe05bc38ef",
+  "test_para": "d641f249cce5e97c88aef1c1aff260565a482343bf3695b3a264508d0d27c61b"
+ },
+ "seed4": {
+  "para_node": "island_effects",
+  "fresh_pairs": 7388,
+  "new_para": "05fdefe76c6e6bbd2448956aae441e35a76cfbbdfb388aff0a041b429d9d2ab1",
+  "mix_para": "8cfa1c9b3f4ad2e336696a6391975bc7319683b6ed035ca3ab866ebb8001e832",
+  "test_para": "5c31b96a78816ee2a8e6f56dbdef94867e298033b9b8df9fe1a93df451b2ec6a"
+ },
+ "seed5": {
+  "para_node": "determiner_noun_agreement",
+  "fresh_pairs": 7393,
+  "new_para": "aa80f2c185b27acc0e531ba335ae49a94a739a640452673d96e3f45f11128368",
+  "mix_para": "2b2d51c8c52296191bb43b267a2577826e736dca529bf58550cbf583fcc16506",
+  "test_para": "cb852ac143bb1e0585a6fec178560b8f02c68c721aaf77c2fdf55d67583c3efb"
+ },
+ "seed6": {
+  "para_node": "subject_verb_agreement",
+  "fresh_pairs": 5418,
+  "new_para": "253407491e08e4572e7566802cf55656e815ebc15e558036607a4b8d32938e68",
+  "mix_para": "e34b5bff35020569f41b66017cbfd73014010740536b0b4219e9f3327ab97c6b",
+  "test_para": "6a48c0e12ef580e4c9611af51e447053529e0ffbd27bd66677ec4bee8fc95b72"
+ },
+ "seed7": {
+  "para_node": "argument_structure",
+  "fresh_pairs": 6412,
+  "new_para": "b8fd6a2ac1e6473ebd2d0e23e07d8c8b697a895e1012aa2a08cbbe681212502c",
+  "mix_para": "0a198669201adfc4a3cfd53c5145bea9bd87c7553e13ad75168331ca11ce8e54",
+  "test_para": "7bf199bdea5623cdbdcf515b63265bce2b74a1878574e7269bba8dcae66c42a9"
+ },
+ "seed8": {
+  "para_node": "filler_gap_dependency",
+  "fresh_pairs": 6411,
+  "new_para": "c796794bcd6e0df4acc0e20d42e6cf51d79462228b0ddf7ed0f3f1390d49b580",
+  "mix_para": "e6dc8d500f34f020898d6f038d9d4ea31ce52ab59a01c0055dc405e378f3c3da",
+  "test_para": "d641f249cce5e97c88aef1c1aff260565a482343bf3695b3a264508d0d27c61b"
+ }
+}

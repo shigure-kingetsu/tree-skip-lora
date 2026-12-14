@@ -1,0 +1,65 @@
+{
+  "val_path": "/root/t/legal_rework/preds/tree20_s2-val.jsonl",
+  "min_rec": 0.8,
+  "min_f1": 0.7,
+  "nodes": {
+    "L1_K1_dispute": {
+      "tp": 43,
+      "fp": 36,
+      "fn": 2,
+      "tn": 2194,
+      "precision": 0.5443037974683544,
+      "recall": 0.9555555555555556,
+      "f1": 0.6935483870967742,
+      "pr_auc": 0.910618446324681,
+      "acc": 0.9832967032967033,
+      "always_no_acc": 0.9802197802197802,
+      "always_no_f1": 0.0,
+      "passed": false
+    },
+    "L1_K2_unilateral": {
+      "tp": 93,
+      "fp": 57,
+      "fn": 12,
+      "tn": 2113,
+      "precision": 0.62,
+      "recall": 0.8857142857142857,
+      "f1": 0.7294117647058823,
+      "pr_auc": 0.890392937618657,
+      "acc": 0.9696703296703296,
+      "always_no_acc": 0.9538461538461539,
+      "always_no_f1": 0.0,
+      "passed": true
+    },
+    "L1_K3_liability_bind": {
+      "tp": 73,
+      "fp": 76,
+      "fn": 12,
+      "tn": 2114,
+      "precision": 0.4899328859060403,
+      "recall": 0.8588235294117647,
+      "f1": 0.6239316239316239,
+      "pr_auc": 0.7711459086215926,
+      "acc": 0.9613186813186814,
+      "always_no_acc": 0.9626373626373627,
+      "always_no_f1": 0.0,
+      "passed": false
+    },
+    "L2_K1_dispute": {
+      "correct": 42,
+      "total": 45,
+      "multi_label_acc": 0.9333333333333333
+    },
+    "L2_K2_unilateral": {
+      "correct": 91,
+      "total": 105,
+      "multi_label_acc": 0.8666666666666667
+    },
+    "L2_K3_liability_bind": {
+      "correct": 85,
+      "total": 85,
+      "multi_label_acc": 1.0
+    }
+  },
+  "passed": false
+}
